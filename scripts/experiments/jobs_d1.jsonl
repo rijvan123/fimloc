@@ -1,0 +1,179 @@
+{"method": "fimloc", "seed": 0, "protocol": "temporal", "cfg": {"save": "fimloc_temporal_s0"}, "tag": "temporal_fimloc_s0"}
+{"method": "attn", "seed": 0, "protocol": "temporal", "cfg": {"save": "attn_temporal_s0"}, "tag": "temporal_attn_s0"}
+{"method": "moe", "seed": 0, "protocol": "temporal", "cfg": {}, "tag": "temporal_moe_s0"}
+{"method": "evid", "seed": 0, "protocol": "temporal", "cfg": {}, "tag": "temporal_evid_s0"}
+{"method": "early", "seed": 0, "protocol": "temporal", "cfg": {}, "tag": "temporal_early_s0"}
+{"method": "single_m1", "seed": 0, "protocol": "temporal", "cfg": {}, "tag": "temporal_single_m1_s0"}
+{"method": "single_m2", "seed": 0, "protocol": "temporal", "cfg": {}, "tag": "temporal_single_m2_s0"}
+{"method": "single_m3", "seed": 0, "protocol": "temporal", "cfg": {}, "tag": "temporal_single_m3_s0"}
+{"method": "advtrain", "seed": 0, "protocol": "temporal", "cfg": {}, "tag": "temporal_advtrain_s0"}
+{"method": "dann", "seed": 0, "protocol": "temporal", "cfg": {}, "tag": "temporal_dann_s0"}
+{"method": "lgbm", "seed": 0, "protocol": "temporal", "cfg": {"save": "lgbm_temporal_s0"}, "tag": "temporal_lgbm_s0"}
+{"method": "xgb", "seed": 0, "protocol": "temporal", "cfg": {}, "tag": "temporal_xgb_s0"}
+{"method": "late", "seed": 0, "protocol": "temporal", "cfg": {}, "tag": "temporal_late_s0"}
+{"method": "stack", "seed": 0, "protocol": "temporal", "cfg": {}, "tag": "temporal_stack_s0"}
+{"method": "fimloc", "seed": 1, "protocol": "temporal", "cfg": {"save": "fimloc_temporal_s1"}, "tag": "temporal_fimloc_s1"}
+{"method": "attn", "seed": 1, "protocol": "temporal", "cfg": {"save": "attn_temporal_s1"}, "tag": "temporal_attn_s1"}
+{"method": "moe", "seed": 1, "protocol": "temporal", "cfg": {}, "tag": "temporal_moe_s1"}
+{"method": "evid", "seed": 1, "protocol": "temporal", "cfg": {}, "tag": "temporal_evid_s1"}
+{"method": "early", "seed": 1, "protocol": "temporal", "cfg": {}, "tag": "temporal_early_s1"}
+{"method": "single_m1", "seed": 1, "protocol": "temporal", "cfg": {}, "tag": "temporal_single_m1_s1"}
+{"method": "single_m2", "seed": 1, "protocol": "temporal", "cfg": {}, "tag": "temporal_single_m2_s1"}
+{"method": "single_m3", "seed": 1, "protocol": "temporal", "cfg": {}, "tag": "temporal_single_m3_s1"}
+{"method": "advtrain", "seed": 1, "protocol": "temporal", "cfg": {}, "tag": "temporal_advtrain_s1"}
+{"method": "dann", "seed": 1, "protocol": "temporal", "cfg": {}, "tag": "temporal_dann_s1"}
+{"method": "lgbm", "seed": 1, "protocol": "temporal", "cfg": {"save": "lgbm_temporal_s1"}, "tag": "temporal_lgbm_s1"}
+{"method": "xgb", "seed": 1, "protocol": "temporal", "cfg": {}, "tag": "temporal_xgb_s1"}
+{"method": "late", "seed": 1, "protocol": "temporal", "cfg": {}, "tag": "temporal_late_s1"}
+{"method": "stack", "seed": 1, "protocol": "temporal", "cfg": {}, "tag": "temporal_stack_s1"}
+{"method": "fimloc", "seed": 2, "protocol": "temporal", "cfg": {"save": "fimloc_temporal_s2"}, "tag": "temporal_fimloc_s2"}
+{"method": "attn", "seed": 2, "protocol": "temporal", "cfg": {"save": "attn_temporal_s2"}, "tag": "temporal_attn_s2"}
+{"method": "moe", "seed": 2, "protocol": "temporal", "cfg": {}, "tag": "temporal_moe_s2"}
+{"method": "evid", "seed": 2, "protocol": "temporal", "cfg": {}, "tag": "temporal_evid_s2"}
+{"method": "early", "seed": 2, "protocol": "temporal", "cfg": {}, "tag": "temporal_early_s2"}
+{"method": "single_m1", "seed": 2, "protocol": "temporal", "cfg": {}, "tag": "temporal_single_m1_s2"}
+{"method": "single_m2", "seed": 2, "protocol": "temporal", "cfg": {}, "tag": "temporal_single_m2_s2"}
+{"method": "single_m3", "seed": 2, "protocol": "temporal", "cfg": {}, "tag": "temporal_single_m3_s2"}
+{"method": "advtrain", "seed": 2, "protocol": "temporal", "cfg": {}, "tag": "temporal_advtrain_s2"}
+{"method": "dann", "seed": 2, "protocol": "temporal", "cfg": {}, "tag": "temporal_dann_s2"}
+{"method": "lgbm", "seed": 2, "protocol": "temporal", "cfg": {"save": "lgbm_temporal_s2"}, "tag": "temporal_lgbm_s2"}
+{"method": "xgb", "seed": 2, "protocol": "temporal", "cfg": {}, "tag": "temporal_xgb_s2"}
+{"method": "late", "seed": 2, "protocol": "temporal", "cfg": {}, "tag": "temporal_late_s2"}
+{"method": "stack", "seed": 2, "protocol": "temporal", "cfg": {}, "tag": "temporal_stack_s2"}
+{"method": "fimloc", "seed": 3, "protocol": "temporal", "cfg": {"save": "fimloc_temporal_s3"}, "tag": "temporal_fimloc_s3"}
+{"method": "attn", "seed": 3, "protocol": "temporal", "cfg": {"save": "attn_temporal_s3"}, "tag": "temporal_attn_s3"}
+{"method": "moe", "seed": 3, "protocol": "temporal", "cfg": {}, "tag": "temporal_moe_s3"}
+{"method": "evid", "seed": 3, "protocol": "temporal", "cfg": {}, "tag": "temporal_evid_s3"}
+{"method": "early", "seed": 3, "protocol": "temporal", "cfg": {}, "tag": "temporal_early_s3"}
+{"method": "single_m1", "seed": 3, "protocol": "temporal", "cfg": {}, "tag": "temporal_single_m1_s3"}
+{"method": "single_m2", "seed": 3, "protocol": "temporal", "cfg": {}, "tag": "temporal_single_m2_s3"}
+{"method": "single_m3", "seed": 3, "protocol": "temporal", "cfg": {}, "tag": "temporal_single_m3_s3"}
+{"method": "advtrain", "seed": 3, "protocol": "temporal", "cfg": {}, "tag": "temporal_advtrain_s3"}
+{"method": "dann", "seed": 3, "protocol": "temporal", "cfg": {}, "tag": "temporal_dann_s3"}
+{"method": "lgbm", "seed": 3, "protocol": "temporal", "cfg": {"save": "lgbm_temporal_s3"}, "tag": "temporal_lgbm_s3"}
+{"method": "xgb", "seed": 3, "protocol": "temporal", "cfg": {}, "tag": "temporal_xgb_s3"}
+{"method": "late", "seed": 3, "protocol": "temporal", "cfg": {}, "tag": "temporal_late_s3"}
+{"method": "stack", "seed": 3, "protocol": "temporal", "cfg": {}, "tag": "temporal_stack_s3"}
+{"method": "fimloc", "seed": 4, "protocol": "temporal", "cfg": {"save": "fimloc_temporal_s4"}, "tag": "temporal_fimloc_s4"}
+{"method": "attn", "seed": 4, "protocol": "temporal", "cfg": {"save": "attn_temporal_s4"}, "tag": "temporal_attn_s4"}
+{"method": "moe", "seed": 4, "protocol": "temporal", "cfg": {}, "tag": "temporal_moe_s4"}
+{"method": "evid", "seed": 4, "protocol": "temporal", "cfg": {}, "tag": "temporal_evid_s4"}
+{"method": "early", "seed": 4, "protocol": "temporal", "cfg": {}, "tag": "temporal_early_s4"}
+{"method": "single_m1", "seed": 4, "protocol": "temporal", "cfg": {}, "tag": "temporal_single_m1_s4"}
+{"method": "single_m2", "seed": 4, "protocol": "temporal", "cfg": {}, "tag": "temporal_single_m2_s4"}
+{"method": "single_m3", "seed": 4, "protocol": "temporal", "cfg": {}, "tag": "temporal_single_m3_s4"}
+{"method": "advtrain", "seed": 4, "protocol": "temporal", "cfg": {}, "tag": "temporal_advtrain_s4"}
+{"method": "dann", "seed": 4, "protocol": "temporal", "cfg": {}, "tag": "temporal_dann_s4"}
+{"method": "lgbm", "seed": 4, "protocol": "temporal", "cfg": {"save": "lgbm_temporal_s4"}, "tag": "temporal_lgbm_s4"}
+{"method": "xgb", "seed": 4, "protocol": "temporal", "cfg": {}, "tag": "temporal_xgb_s4"}
+{"method": "late", "seed": 4, "protocol": "temporal", "cfg": {}, "tag": "temporal_late_s4"}
+{"method": "stack", "seed": 4, "protocol": "temporal", "cfg": {}, "tag": "temporal_stack_s4"}
+{"method": "fimloc_caug", "seed": 0, "protocol": "temporal", "cfg": {"save": "fimloc_caug_temporal_s0"}, "tag": "temporal_fimloc_caug_s0"}
+{"method": "attn_caug", "seed": 0, "protocol": "temporal", "cfg": {"save": "attn_caug_temporal_s0"}, "tag": "temporal_attn_caug_s0"}
+{"method": "fimloc_caug", "seed": 1, "protocol": "temporal", "cfg": {"save": "fimloc_caug_temporal_s1"}, "tag": "temporal_fimloc_caug_s1"}
+{"method": "attn_caug", "seed": 1, "protocol": "temporal", "cfg": {"save": "attn_caug_temporal_s1"}, "tag": "temporal_attn_caug_s1"}
+{"method": "fimloc_caug", "seed": 2, "protocol": "temporal", "cfg": {"save": "fimloc_caug_temporal_s2"}, "tag": "temporal_fimloc_caug_s2"}
+{"method": "attn_caug", "seed": 2, "protocol": "temporal", "cfg": {"save": "attn_caug_temporal_s2"}, "tag": "temporal_attn_caug_s2"}
+{"method": "fimloc_caug", "seed": 3, "protocol": "temporal", "cfg": {"save": "fimloc_caug_temporal_s3"}, "tag": "temporal_fimloc_caug_s3"}
+{"method": "attn_caug", "seed": 3, "protocol": "temporal", "cfg": {"save": "attn_caug_temporal_s3"}, "tag": "temporal_attn_caug_s3"}
+{"method": "fimloc_caug", "seed": 4, "protocol": "temporal", "cfg": {"save": "fimloc_caug_temporal_s4"}, "tag": "temporal_fimloc_caug_s4"}
+{"method": "attn_caug", "seed": 4, "protocol": "temporal", "cfg": {"save": "attn_caug_temporal_s4"}, "tag": "temporal_attn_caug_s4"}
+{"method": "abl_nogate", "seed": 0, "protocol": "temporal", "cfg": {"gate": false, "save": "abl_nogate_temporal_s0"}, "tag": "temporal_abl_nogate_s0"}
+{"method": "abl_nocon", "seed": 0, "protocol": "temporal", "cfg": {"lam": [0, 0.1, 0.1, 1.0]}, "tag": "temporal_abl_nocon_s0"}
+{"method": "abl_novar", "seed": 0, "protocol": "temporal", "cfg": {"lam": [0.1, 0, 0.1, 1.0]}, "tag": "temporal_abl_novar_s0"}
+{"method": "abl_noobf", "seed": 0, "protocol": "temporal", "cfg": {"lam": [0.1, 0.1, 0, 1.0], "save": "abl_noobf_temporal_s0"}, "tag": "temporal_abl_noobf_s0"}
+{"method": "abl_non2", "seed": 0, "protocol": "temporal", "cfg": {"lam": [0, 0, 0, 1.0], "save": "abl_non2_temporal_s0"}, "tag": "temporal_abl_non2_s0"}
+{"method": "abl_nodrop", "seed": 0, "protocol": "temporal", "cfg": {"dropout": 0.0}, "tag": "temporal_abl_nodrop_s0"}
+{"method": "abl_noint", "seed": 0, "protocol": "temporal", "cfg": {"lam": [0.1, 0.1, 0.1, 0.0]}, "tag": "temporal_abl_noint_s0"}
+{"method": "abl_nogate", "seed": 1, "protocol": "temporal", "cfg": {"gate": false, "save": "abl_nogate_temporal_s1"}, "tag": "temporal_abl_nogate_s1"}
+{"method": "abl_nocon", "seed": 1, "protocol": "temporal", "cfg": {"lam": [0, 0.1, 0.1, 1.0]}, "tag": "temporal_abl_nocon_s1"}
+{"method": "abl_novar", "seed": 1, "protocol": "temporal", "cfg": {"lam": [0.1, 0, 0.1, 1.0]}, "tag": "temporal_abl_novar_s1"}
+{"method": "abl_noobf", "seed": 1, "protocol": "temporal", "cfg": {"lam": [0.1, 0.1, 0, 1.0], "save": "abl_noobf_temporal_s1"}, "tag": "temporal_abl_noobf_s1"}
+{"method": "abl_non2", "seed": 1, "protocol": "temporal", "cfg": {"lam": [0, 0, 0, 1.0], "save": "abl_non2_temporal_s1"}, "tag": "temporal_abl_non2_s1"}
+{"method": "abl_nodrop", "seed": 1, "protocol": "temporal", "cfg": {"dropout": 0.0}, "tag": "temporal_abl_nodrop_s1"}
+{"method": "abl_noint", "seed": 1, "protocol": "temporal", "cfg": {"lam": [0.1, 0.1, 0.1, 0.0]}, "tag": "temporal_abl_noint_s1"}
+{"method": "abl_nogate", "seed": 2, "protocol": "temporal", "cfg": {"gate": false, "save": "abl_nogate_temporal_s2"}, "tag": "temporal_abl_nogate_s2"}
+{"method": "abl_nocon", "seed": 2, "protocol": "temporal", "cfg": {"lam": [0, 0.1, 0.1, 1.0]}, "tag": "temporal_abl_nocon_s2"}
+{"method": "abl_novar", "seed": 2, "protocol": "temporal", "cfg": {"lam": [0.1, 0, 0.1, 1.0]}, "tag": "temporal_abl_novar_s2"}
+{"method": "abl_noobf", "seed": 2, "protocol": "temporal", "cfg": {"lam": [0.1, 0.1, 0, 1.0], "save": "abl_noobf_temporal_s2"}, "tag": "temporal_abl_noobf_s2"}
+{"method": "abl_non2", "seed": 2, "protocol": "temporal", "cfg": {"lam": [0, 0, 0, 1.0], "save": "abl_non2_temporal_s2"}, "tag": "temporal_abl_non2_s2"}
+{"method": "abl_nodrop", "seed": 2, "protocol": "temporal", "cfg": {"dropout": 0.0}, "tag": "temporal_abl_nodrop_s2"}
+{"method": "abl_noint", "seed": 2, "protocol": "temporal", "cfg": {"lam": [0.1, 0.1, 0.1, 0.0]}, "tag": "temporal_abl_noint_s2"}
+{"method": "abl_nogate", "seed": 3, "protocol": "temporal", "cfg": {"gate": false, "save": "abl_nogate_temporal_s3"}, "tag": "temporal_abl_nogate_s3"}
+{"method": "abl_nocon", "seed": 3, "protocol": "temporal", "cfg": {"lam": [0, 0.1, 0.1, 1.0]}, "tag": "temporal_abl_nocon_s3"}
+{"method": "abl_novar", "seed": 3, "protocol": "temporal", "cfg": {"lam": [0.1, 0, 0.1, 1.0]}, "tag": "temporal_abl_novar_s3"}
+{"method": "abl_noobf", "seed": 3, "protocol": "temporal", "cfg": {"lam": [0.1, 0.1, 0, 1.0], "save": "abl_noobf_temporal_s3"}, "tag": "temporal_abl_noobf_s3"}
+{"method": "abl_non2", "seed": 3, "protocol": "temporal", "cfg": {"lam": [0, 0, 0, 1.0], "save": "abl_non2_temporal_s3"}, "tag": "temporal_abl_non2_s3"}
+{"method": "abl_nodrop", "seed": 3, "protocol": "temporal", "cfg": {"dropout": 0.0}, "tag": "temporal_abl_nodrop_s3"}
+{"method": "abl_noint", "seed": 3, "protocol": "temporal", "cfg": {"lam": [0.1, 0.1, 0.1, 0.0]}, "tag": "temporal_abl_noint_s3"}
+{"method": "abl_nogate", "seed": 4, "protocol": "temporal", "cfg": {"gate": false, "save": "abl_nogate_temporal_s4"}, "tag": "temporal_abl_nogate_s4"}
+{"method": "abl_nocon", "seed": 4, "protocol": "temporal", "cfg": {"lam": [0, 0.1, 0.1, 1.0]}, "tag": "temporal_abl_nocon_s4"}
+{"method": "abl_novar", "seed": 4, "protocol": "temporal", "cfg": {"lam": [0.1, 0, 0.1, 1.0]}, "tag": "temporal_abl_novar_s4"}
+{"method": "abl_noobf", "seed": 4, "protocol": "temporal", "cfg": {"lam": [0.1, 0.1, 0, 1.0], "save": "abl_noobf_temporal_s4"}, "tag": "temporal_abl_noobf_s4"}
+{"method": "abl_non2", "seed": 4, "protocol": "temporal", "cfg": {"lam": [0, 0, 0, 1.0], "save": "abl_non2_temporal_s4"}, "tag": "temporal_abl_non2_s4"}
+{"method": "abl_nodrop", "seed": 4, "protocol": "temporal", "cfg": {"dropout": 0.0}, "tag": "temporal_abl_nodrop_s4"}
+{"method": "abl_noint", "seed": 4, "protocol": "temporal", "cfg": {"lam": [0.1, 0.1, 0.1, 0.0]}, "tag": "temporal_abl_noint_s4"}
+{"method": "fimloc", "seed": 0, "protocol": "variant", "cfg": {}, "tag": "variant_fimloc_s0"}
+{"method": "abl_nocon", "seed": 0, "protocol": "variant", "cfg": {"lam": [0, 0.1, 0.1, 1.0]}, "tag": "variant_abl_nocon_s0"}
+{"method": "abl_novar", "seed": 0, "protocol": "variant", "cfg": {"lam": [0.1, 0, 0.1, 1.0]}, "tag": "variant_abl_novar_s0"}
+{"method": "abl_noobf", "seed": 0, "protocol": "variant", "cfg": {"lam": [0.1, 0.1, 0, 1.0]}, "tag": "variant_abl_noobf_s0"}
+{"method": "abl_non2", "seed": 0, "protocol": "variant", "cfg": {"lam": [0, 0, 0, 1.0]}, "tag": "variant_abl_non2_s0"}
+{"method": "attn", "seed": 0, "protocol": "variant", "cfg": {}, "tag": "variant_attn_s0"}
+{"method": "lgbm", "seed": 0, "protocol": "variant", "cfg": {}, "tag": "variant_lgbm_s0"}
+{"method": "fimloc", "seed": 1, "protocol": "variant", "cfg": {}, "tag": "variant_fimloc_s1"}
+{"method": "abl_nocon", "seed": 1, "protocol": "variant", "cfg": {"lam": [0, 0.1, 0.1, 1.0]}, "tag": "variant_abl_nocon_s1"}
+{"method": "abl_novar", "seed": 1, "protocol": "variant", "cfg": {"lam": [0.1, 0, 0.1, 1.0]}, "tag": "variant_abl_novar_s1"}
+{"method": "abl_noobf", "seed": 1, "protocol": "variant", "cfg": {"lam": [0.1, 0.1, 0, 1.0]}, "tag": "variant_abl_noobf_s1"}
+{"method": "abl_non2", "seed": 1, "protocol": "variant", "cfg": {"lam": [0, 0, 0, 1.0]}, "tag": "variant_abl_non2_s1"}
+{"method": "attn", "seed": 1, "protocol": "variant", "cfg": {}, "tag": "variant_attn_s1"}
+{"method": "lgbm", "seed": 1, "protocol": "variant", "cfg": {}, "tag": "variant_lgbm_s1"}
+{"method": "fimloc", "seed": 2, "protocol": "variant", "cfg": {}, "tag": "variant_fimloc_s2"}
+{"method": "abl_nocon", "seed": 2, "protocol": "variant", "cfg": {"lam": [0, 0.1, 0.1, 1.0]}, "tag": "variant_abl_nocon_s2"}
+{"method": "abl_novar", "seed": 2, "protocol": "variant", "cfg": {"lam": [0.1, 0, 0.1, 1.0]}, "tag": "variant_abl_novar_s2"}
+{"method": "abl_noobf", "seed": 2, "protocol": "variant", "cfg": {"lam": [0.1, 0.1, 0, 1.0]}, "tag": "variant_abl_noobf_s2"}
+{"method": "abl_non2", "seed": 2, "protocol": "variant", "cfg": {"lam": [0, 0, 0, 1.0]}, "tag": "variant_abl_non2_s2"}
+{"method": "attn", "seed": 2, "protocol": "variant", "cfg": {}, "tag": "variant_attn_s2"}
+{"method": "lgbm", "seed": 2, "protocol": "variant", "cfg": {}, "tag": "variant_lgbm_s2"}
+{"method": "fimloc", "seed": 0, "protocol": "masked", "cfg": {"no_perturb": true}, "tag": "masked_fimloc_s0"}
+{"method": "attn", "seed": 0, "protocol": "masked", "cfg": {"no_perturb": true}, "tag": "masked_attn_s0"}
+{"method": "lgbm", "seed": 0, "protocol": "masked", "cfg": {"no_perturb": true}, "tag": "masked_lgbm_s0"}
+{"method": "fimloc", "seed": 1, "protocol": "masked", "cfg": {"no_perturb": true}, "tag": "masked_fimloc_s1"}
+{"method": "attn", "seed": 1, "protocol": "masked", "cfg": {"no_perturb": true}, "tag": "masked_attn_s1"}
+{"method": "lgbm", "seed": 1, "protocol": "masked", "cfg": {"no_perturb": true}, "tag": "masked_lgbm_s1"}
+{"method": "fimloc", "seed": 2, "protocol": "masked", "cfg": {"no_perturb": true}, "tag": "masked_fimloc_s2"}
+{"method": "attn", "seed": 2, "protocol": "masked", "cfg": {"no_perturb": true}, "tag": "masked_attn_s2"}
+{"method": "lgbm", "seed": 2, "protocol": "masked", "cfg": {"no_perturb": true}, "tag": "masked_lgbm_s2"}
+{"method": "fimloc", "seed": 0, "protocol": "temporal", "cfg": {"lam": [0, 0.1, 0.1, 1.0], "no_perturb": true}, "tag": "sweep_l1_0_s0"}
+{"method": "fimloc", "seed": 0, "protocol": "temporal", "cfg": {"lam": [0.03, 0.1, 0.1, 1.0], "no_perturb": true}, "tag": "sweep_l1_0.03_s0"}
+{"method": "fimloc", "seed": 0, "protocol": "temporal", "cfg": {"lam": [0.3, 0.1, 0.1, 1.0], "no_perturb": true}, "tag": "sweep_l1_0.3_s0"}
+{"method": "fimloc", "seed": 0, "protocol": "temporal", "cfg": {"lam": [1.0, 0.1, 0.1, 1.0], "no_perturb": true}, "tag": "sweep_l1_1.0_s0"}
+{"method": "fimloc", "seed": 0, "protocol": "temporal", "cfg": {"lam": [0.1, 0.1, 0, 1.0], "no_perturb": true}, "tag": "sweep_l3_0_s0"}
+{"method": "fimloc", "seed": 0, "protocol": "temporal", "cfg": {"lam": [0.1, 0.1, 0.03, 1.0], "no_perturb": true}, "tag": "sweep_l3_0.03_s0"}
+{"method": "fimloc", "seed": 0, "protocol": "temporal", "cfg": {"lam": [0.1, 0.1, 0.3, 1.0], "no_perturb": true}, "tag": "sweep_l3_0.3_s0"}
+{"method": "fimloc", "seed": 0, "protocol": "temporal", "cfg": {"lam": [0.1, 0.1, 1.0, 1.0], "no_perturb": true}, "tag": "sweep_l3_1.0_s0"}
+{"method": "fimloc", "seed": 0, "protocol": "temporal", "cfg": {"lam": [0.1, 0.1, 0.1, 0.1], "no_perturb": true}, "tag": "sweep_l4_0.1_s0"}
+{"method": "fimloc", "seed": 0, "protocol": "temporal", "cfg": {"lam": [0.1, 0.1, 0.1, 0.3], "no_perturb": true}, "tag": "sweep_l4_0.3_s0"}
+{"method": "fimloc", "seed": 0, "protocol": "temporal", "cfg": {"lam": [0.1, 0.1, 0.1, 3.0], "no_perturb": true}, "tag": "sweep_l4_3.0_s0"}
+{"method": "fimloc", "seed": 0, "protocol": "temporal", "cfg": {"beta": 0.5}, "tag": "sweep_beta_0.5_s0"}
+{"method": "fimloc", "seed": 0, "protocol": "temporal", "cfg": {"beta": 2.0}, "tag": "sweep_beta_2.0_s0"}
+{"method": "fimloc", "seed": 0, "protocol": "temporal", "cfg": {"beta": 4.0}, "tag": "sweep_beta_4.0_s0"}
+{"method": "fimloc", "seed": 0, "protocol": "temporal", "cfg": {"dropout": 0.2}, "tag": "sweep_drop_0.2_s0"}
+{"method": "fimloc", "seed": 0, "protocol": "temporal", "cfg": {"dropout": 0.3}, "tag": "sweep_drop_0.3_s0"}
+{"method": "fimloc", "seed": 0, "protocol": "temporal", "cfg": {"dropout": 0.5}, "tag": "sweep_drop_0.5_s0"}
+{"method": "fimloc", "seed": 1, "protocol": "temporal", "cfg": {"lam": [0, 0.1, 0.1, 1.0], "no_perturb": true}, "tag": "sweep_l1_0_s1"}
+{"method": "fimloc", "seed": 1, "protocol": "temporal", "cfg": {"lam": [0.03, 0.1, 0.1, 1.0], "no_perturb": true}, "tag": "sweep_l1_0.03_s1"}
+{"method": "fimloc", "seed": 1, "protocol": "temporal", "cfg": {"lam": [0.3, 0.1, 0.1, 1.0], "no_perturb": true}, "tag": "sweep_l1_0.3_s1"}
+{"method": "fimloc", "seed": 1, "protocol": "temporal", "cfg": {"lam": [1.0, 0.1, 0.1, 1.0], "no_perturb": true}, "tag": "sweep_l1_1.0_s1"}
+{"method": "fimloc", "seed": 1, "protocol": "temporal", "cfg": {"lam": [0.1, 0.1, 0, 1.0], "no_perturb": true}, "tag": "sweep_l3_0_s1"}
+{"method": "fimloc", "seed": 1, "protocol": "temporal", "cfg": {"lam": [0.1, 0.1, 0.03, 1.0], "no_perturb": true}, "tag": "sweep_l3_0.03_s1"}
+{"method": "fimloc", "seed": 1, "protocol": "temporal", "cfg": {"lam": [0.1, 0.1, 0.3, 1.0], "no_perturb": true}, "tag": "sweep_l3_0.3_s1"}
+{"method": "fimloc", "seed": 1, "protocol": "temporal", "cfg": {"lam": [0.1, 0.1, 1.0, 1.0], "no_perturb": true}, "tag": "sweep_l3_1.0_s1"}
+{"method": "fimloc", "seed": 1, "protocol": "temporal", "cfg": {"lam": [0.1, 0.1, 0.1, 0.1], "no_perturb": true}, "tag": "sweep_l4_0.1_s1"}
+{"method": "fimloc", "seed": 1, "protocol": "temporal", "cfg": {"lam": [0.1, 0.1, 0.1, 0.3], "no_perturb": true}, "tag": "sweep_l4_0.3_s1"}
+{"method": "fimloc", "seed": 1, "protocol": "temporal", "cfg": {"lam": [0.1, 0.1, 0.1, 3.0], "no_perturb": true}, "tag": "sweep_l4_3.0_s1"}
+{"method": "fimloc", "seed": 1, "protocol": "temporal", "cfg": {"beta": 0.5}, "tag": "sweep_beta_0.5_s1"}
+{"method": "fimloc", "seed": 1, "protocol": "temporal", "cfg": {"beta": 2.0}, "tag": "sweep_beta_2.0_s1"}
+{"method": "fimloc", "seed": 1, "protocol": "temporal", "cfg": {"beta": 4.0}, "tag": "sweep_beta_4.0_s1"}
+{"method": "fimloc", "seed": 1, "protocol": "temporal", "cfg": {"dropout": 0.2}, "tag": "sweep_drop_0.2_s1"}
+{"method": "fimloc", "seed": 1, "protocol": "temporal", "cfg": {"dropout": 0.3}, "tag": "sweep_drop_0.3_s1"}
+{"method": "fimloc", "seed": 1, "protocol": "temporal", "cfg": {"dropout": 0.5}, "tag": "sweep_drop_0.5_s1"}

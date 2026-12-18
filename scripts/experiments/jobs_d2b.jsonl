@@ -1,0 +1,10 @@
+{"method": "fimloc_caug", "seed": 0, "cfg": {}, "tag": "d2_fimloc_caug_s0"}
+{"method": "attn_caug", "seed": 0, "cfg": {}, "tag": "d2_attn_caug_s0"}
+{"method": "fimloc_caug", "seed": 1, "cfg": {}, "tag": "d2_fimloc_caug_s1"}
+{"method": "attn_caug", "seed": 1, "cfg": {}, "tag": "d2_attn_caug_s1"}
+{"method": "fimloc_caug", "seed": 2, "cfg": {}, "tag": "d2_fimloc_caug_s2"}
+{"method": "attn_caug", "seed": 2, "cfg": {}, "tag": "d2_attn_caug_s2"}
+{"method": "fimloc_caug", "seed": 3, "cfg": {}, "tag": "d2_fimloc_caug_s3"}
+{"method": "attn_caug", "seed": 3, "cfg": {}, "tag": "d2_attn_caug_s3"}
+{"method": "fimloc_caug", "seed": 4, "cfg": {}, "tag": "d2_fimloc_caug_s4"}
+{"method": "attn_caug", "seed": 4, "cfg": {}, "tag": "d2_attn_caug_s4"}

@@ -1,0 +1,10 @@
+Method / measure,Seeds,Macro-F1,Accuracy,ECE,n test,Families
+FIMLoc sequence encoder (M4),5,0.4509 ± 0.0198,0.7284 ± 0.0079,0.0296 ± 0.0029,3547,44
+"Sequence encoder, no gate",5,0.4509 ± 0.0198,0.7284 ± 0.0079,0.0296 ± 0.0029,3547,44
+LightGBM bag-of-calls,5,0.7175 ± 0.0019,0.8359 ± 0.0013,0.0944 ± 0.0018,3547,44
+MLP bag-of-calls,5,0.6294 ± 0.0083,0.7824 ± 0.0017,0.0204 ± 0.0067,3547,44
+localization: fimloc_ig,5,pointing 0.066 ± 0.039,P@3 0.077 ± 0.032,R@5 0.045 ± 0.010,coverage@0.9 1.000 ± 0.000,set 186.5 ± 0.0
+localization: attention,5,pointing 0.153 ± 0.044,P@3 0.145 ± 0.031,R@5 0.065 ± 0.013,coverage@0.9 1.000 ± 0.000,set 186.5 ± 0.0
+localization: grad_x_input,5,pointing 0.083 ± 0.039,P@3 0.095 ± 0.031,R@5 0.052 ± 0.012,coverage@0.9 0.982 ± 0.041,set 186.3 ± 0.4
+localization: random,5,pointing 0.211 ± 0.003,P@3 0.209 ± 0.002,R@5 0.071 ± 0.003,coverage@0.9 1.000 ± 0.000,set 186.5 ± 0.0
+randomisation check (median Spearman),5,0.451 ± 0.038,,,,

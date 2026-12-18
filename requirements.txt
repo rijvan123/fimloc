@@ -1,0 +1,17 @@
+# FIMLoc v1.0.0, Python 3.13, CPU. Versions used for every result in the article.
+# PyTorch CPU wheels: pip install -r requirements.txt --extra-index-url https://download.pytorch.org/whl/cpu
+lightgbm==4.7.0
+matplotlib==3.11.2
+numpy==2.5.5
+pandas==3.1.2
+pefile==2024.8.26
+polars==2.2.0
+pytest==9.2.0
+requests
+scikit-learn==1.10.0
+scipy==1.18.1
+signify==0.7.1
+torch==2.15.0
+tqdm==4.70.1
+xgboost==3.4.1
+# EMBER2024 feature extractor (data scripts only): pip install "thrember @ git+https://github.com/FutureComputing4AI/EMBER2024.git@0ef753e"

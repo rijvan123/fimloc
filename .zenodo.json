@@ -1,0 +1,32 @@
+{
+  "title": "FIMLoc: Forensic-Integrity-Aware Multimodal Learning Framework for Robust Detection and Evidence Localization of Obfuscated and Polymorphic Malware",
+  "upload_type": "software",
+  "version": "v1.0.0",
+  "publication_date": "2026-12-16",
+  "description": "Source code, configuration files, integrity-indicator definitions, split and variant-cluster definitions, diagram and figure sources, result files and the data-provenance manifest of the article “Forensic-Integrity-Aware Multimodal Learning Framework for Robust Detection and Evidence Localization of Obfuscated and Polymorphic Malware” submitted to the International Journal of Machine Learning and Cybernetics. FIMLoc is a multimodal learning framework that weighs each evidence source by its forensic integrity, detects obfuscated and polymorphic malware and localizes the evidence behind each verdict.",
+  "creators": [
+    {
+      "name": "Beg, Rijvan",
+      "affiliation": "Department of Computer Science and Engineering, SRM University-AP, Amaravati-522240, Andhra Pradesh, India"
+    }
+  ],
+  "license": "MIT",
+  "access_right": "open",
+  "keywords": [
+    "Multimodal learning",
+    "Malware detection",
+    "Obfuscation",
+    "Evidence localization",
+    "Digital forensics",
+    "FIMLoc"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/rijvan123/fimloc/tree/v1.0.0",
+      "relation": "isSupplementTo",
+      "resource_type": "software",
+      "scheme": "url"
+    }
+  ],
+  "notes": "Corresponding author: Rijvan Beg (rijvan.beg@gmail.com). GitHub and Zenodo: rijvan123."
+}

@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "FIMLoc: Forensic-Integrity-Aware Multimodal Learning Framework for Robust Detection and Evidence Localization of Obfuscated and Polymorphic Malware"
+version: 1.0.0
+date-released: 2026-12-16
+doi: 10.5281/zenodo.25380784
+license: MIT
+repository-code: "https://github.com/rijvan123/fimloc"
+keywords: ["Multimodal learning", "Malware detection", "Obfuscation", "Evidence localization", "Digital forensics", "FIMLoc"]
+authors:
+  - family-names: Beg
+    given-names: Rijvan
+    affiliation: "Department of Computer Science and Engineering, SRM University-AP, Amaravati-522240, Andhra Pradesh, India"
+    email: rijvan.beg@gmail.com
+preferred-citation:
+  type: article
+  title: "Forensic-Integrity-Aware Multimodal Learning Framework for Robust Detection and Evidence Localization of Obfuscated and Polymorphic Malware"
+  journal: "International Journal of Machine Learning and Cybernetics"
+  authors:
+    - family-names: Beg
+      given-names: Rijvan
+      affiliation: "Department of Computer Science and Engineering, SRM University-AP, Amaravati-522240, Andhra Pradesh, India"
+      email: rijvan.beg@gmail.com
+  year: 2026
+  notes: "Submitted manuscript"

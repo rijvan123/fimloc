@@ -1,0 +1,22 @@
+{
+ "reports": 31844,
+ "vocab": 344,
+ "families_ge70_train": 44,
+ "labelled": 23787,
+ "split_counts": [
+  22290,
+  4777,
+  4777
+ ],
+ "old_iota44_fire_rate": 0.9653,
+ "refined_iota44_fire_rate_per_category": {
+  "antivm_": 0.1131,
+  "antisandbox_": 0.0393,
+  "antidebug_": 0.014,
+  "antiav_": 0.0928
+ },
+ "refined_any": 0.2338,
+ "cape_packer_signature_rate": 0.0018,
+ "with_gt_window": 29768,
+ "split_note": "random 70/15/15 split (seed 2026); WinMET parsed reports carry no report date, so no temporal split"
+}

@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fimloc"
+version = "1.0.0"
+description = "Forensic-Integrity-Aware Multimodal Learning Framework for Robust Detection and Evidence Localization of Obfuscated and Polymorphic Malware"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.11"
+authors = [{name = "Rijvan Beg", email = "rijvan.beg@gmail.com"}]
+keywords = ["Multimodal learning", "Malware detection", "Obfuscation", "Evidence localization", "Digital forensics"]
+classifiers = ["Programming Language :: Python :: 3", "License :: OSI Approved :: MIT License", "Topic :: Security", "Topic :: Scientific/Engineering :: Artificial Intelligence"]
+dependencies = ["numpy>=2.0", "scipy>=1.13", "scikit-learn>=1.5", "pandas>=2.2", "torch>=2.4", "lightgbm>=4.5", "matplotlib>=3.9"]
+
+[project.optional-dependencies]
+data = ["pefile", "polars", "requests", "tqdm", "xgboost", "signify"]
+test = ["pytest>=8"]
+
+[project.urls]
+Homepage = "https://github.com/rijvan123/fimloc"
+Archive = "https://doi.org/10.5281/zenodo.25380784"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

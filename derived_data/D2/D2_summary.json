@@ -1,0 +1,39 @@
+{
+ "train": {
+  "samples": 75297,
+  "static_and_m4": 74703,
+  "static_only": 0,
+  "m4_only": 594,
+  "per_category": {
+   "clean": 24433,
+   "dropper": 8243,
+   "keylogger": 4378,
+   "trojan": 8733,
+   "coinminer": 6891,
+   "backdoor": 11061,
+   "ransomware": 9627,
+   "rat": 1697,
+   "windows_syswow64": 234
+  },
+  "m4_truncated": 15192
+ },
+ "test": {
+  "samples": 17402,
+  "static_and_m4": 17339,
+  "static_only": 0,
+  "m4_only": 63,
+  "per_category": {
+   "coinminer": 1684,
+   "clean": 7944,
+   "ransomware": 2139,
+   "backdoor": 1940,
+   "trojan": 1085,
+   "dropper": 252,
+   "rat": 1258,
+   "keylogger": 1041,
+   "windows_syswow64": 59
+  },
+  "m4_truncated": 2136
+ },
+ "vocab_size": 1692
+}

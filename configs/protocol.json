@@ -1,0 +1,75 @@
+{
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "D1_EMBER2024": {
+    "weeks_train": [
+      0,
+      43
+    ],
+    "weeks_val": [
+      44,
+      51
+    ],
+    "weeks_test": [
+      52,
+      63
+    ],
+    "sample_seed": "FIMLoc-S4-2026",
+    "files_per_week_max": 5000,
+    "modalities": [
+      "M1 static",
+      "M2 static (header/sections)",
+      "M3 capa capabilities"
+    ],
+    "variant_clusters": "section-layout + import-set MinHash (derived_data/D1/D1_train_variant_clusters.npy)"
+  },
+  "D2_QuoVadis": {
+    "split": "authors' train/test",
+    "max_api_len": 512,
+    "modalities": [
+      "M1",
+      "M2",
+      "M4 Speakeasy API sequence"
+    ],
+    "drop_duplicate_sha256": 446
+  },
+  "D3_WinMET": {
+    "split": "random 70/15/15 (reports carry no dates)",
+    "localization_ground_truth": "CAPEv2 signature call marks",
+    "indicator_iota4": "four CAPE category counts"
+  },
+  "D4_MemMal_D2024": {
+    "split": "group-aware by sample hash",
+    "modality": "M5 memory"
+  },
+  "conformal": {
+    "alpha": [
+      0.05,
+      0.1,
+      0.2
+    ],
+    "main_score": "any region (Eqs. 13-14)",
+    "esm_score": "strict"
+  },
+  "simulated_perturbations": {
+    "missing_rates": [
+      0.1,
+      0.3,
+      0.5,
+      0.7,
+      1.0
+    ],
+    "tamper_rates": [
+      0.1,
+      0.3,
+      0.5
+    ],
+    "label": "simulated"
+  },
+  "attack_version": "MITRE ATT&CK Enterprise v20.1"
+}

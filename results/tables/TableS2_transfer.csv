@@ -1,0 +1,3 @@
+Setting,Seeds,ROC-AUC,Macro-F1,TPR@FPR1%,n train,n test
+ember2024_to_quovadis,5,0.9401 ± 0.0070,0.8538 ± 0.0097,0.3828 ± 0.0185,110088,17339
+quovadis_in_domain,5,0.9944 ± 0.0014,0.9665 ± 0.0008,0.9438 ± 0.0017,66832,17339

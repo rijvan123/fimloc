@@ -1,0 +1,14 @@
+Prediction,Seeds,Mean difference,d_z,"P (paired t, two-sided)",P Holm,Label,Direction predicted at S2/S3
+"P1 FIMLoc vs attention: tamper ΔF1 (M1 0.5, visible)",5,-0.0006,-0.04,0.932,1,simulated,predicted < 0
+P1' FIMLoc+caug vs attention: tamper ΔF1,5,-0.0621,-6.64,0.00012,0.000838,simulated,predicted < 0
+P1'' FIMLoc+caug vs attention+caug: tamper ΔF1 (visible),5,-0.0015,-1.66,0.0207,0.103,simulated,predicted < 0
+P1'' FIMLoc+caug vs attention+caug: tamper ΔF1 (blind),5,+0.0071,3.39,0.00162,0.00974,simulated,predicted ≤ 0
+P2 FIMLoc vs LightGBM: ROC-AUC (clean),5,-0.0033,-6.93,0.000101,0.000812,measured,predicted ≥ 0
+P2 FIMLoc vs attention: challenge recall,5,+0.0245,0.58,0.264,0.909,measured,predicted > 0
+P3 FIMLoc vs − L_obf: packed recall (tag),5,+0.0022,0.13,0.789,1,measured,predicted > 0
+P4 FIMLoc vs attention: unseen-variant recall,3,-0.0023,-0.99,0.227,0.909,measured,predicted > 0
+P5 D1 pointing: FIMLoc IG vs random,5,-0.1364,,,,measured,predicted > 0
+P5 D1 any-region coverage at 0.9 (random split),5,0.8962,,,,measured,predicted ≈ 0.90
+P6 tamper flags alone predict verdict (ROC-AUC),5,0.4983,,,,simulated,predicted ≈ 0.5
+P6 ledger tamper detection (all 5 edit kinds),5,1.0000,,,,measured,predicted = 1.0
+P5 D3 pointing: FIMLoc IG vs random,5,-0.1447,,,,measured,predicted > 0

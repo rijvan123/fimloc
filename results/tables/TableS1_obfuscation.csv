@@ -1,0 +1,67 @@
+Method,Group,n test,Seeds,Recall at val. FPR 1%
+FIMLoc,tag_packed,1158,5,0.9128 ± 0.0162
+FIMLoc,tag_not_packed,13854,5,0.8857 ± 0.0112
+FIMLoc,sens_packed,4322,5,0.9300 ± 0.0109
+FIMLoc,sens_not_packed,10690,5,0.8707 ± 0.0126
+FIMLoc,packer_upx,238,5,0.9933 ± 0.0076
+FIMLoc,packer_vmprotect,311,5,0.9505 ± 0.0087
+FIMLoc,packer_themida,416,5,0.9885 ± 0.0026
+FIMLoc,packer_nsis,139,5,0.4590 ± 0.1354
+FIMLoc,packer_enigmaprotector,24,5,0.9000 ± 0.0228
+FIMLoc + corruption-aug. calib.,tag_packed,1158,5,0.8974 ± 0.0085
+FIMLoc + corruption-aug. calib.,tag_not_packed,13854,5,0.8755 ± 0.0051
+FIMLoc + corruption-aug. calib.,sens_packed,4322,5,0.9222 ± 0.0048
+FIMLoc + corruption-aug. calib.,sens_not_packed,10690,5,0.8591 ± 0.0055
+FIMLoc + corruption-aug. calib.,packer_upx,238,5,0.9958 ± 0.0000
+FIMLoc + corruption-aug. calib.,packer_vmprotect,311,5,0.9325 ± 0.0109
+FIMLoc + corruption-aug. calib.,packer_themida,416,5,0.9899 ± 0.0026
+FIMLoc + corruption-aug. calib.,packer_nsis,139,5,0.3655 ± 0.0672
+FIMLoc + corruption-aug. calib.,packer_enigmaprotector,24,5,0.8833 ± 0.0543
+Attention (no integrity),tag_packed,1158,5,0.9097 ± 0.0191
+Attention (no integrity),tag_not_packed,13854,5,0.8947 ± 0.0035
+Attention (no integrity),sens_packed,4322,5,0.9310 ± 0.0111
+Attention (no integrity),sens_not_packed,10690,5,0.8816 ± 0.0051
+Attention (no integrity),packer_upx,238,5,0.9958 ± 0.0042
+Attention (no integrity),packer_vmprotect,311,5,0.9473 ± 0.0049
+Attention (no integrity),packer_themida,416,5,0.9894 ± 0.0027
+Attention (no integrity),packer_nsis,139,5,0.4288 ± 0.1490
+Attention (no integrity),packer_enigmaprotector,24,5,0.9083 ± 0.0186
+LightGBM (all),tag_packed,1158,5,0.9568 ± 0.0029
+LightGBM (all),tag_not_packed,13854,5,0.9270 ± 0.0020
+LightGBM (all),sens_packed,4322,5,0.9580 ± 0.0015
+LightGBM (all),sens_not_packed,10690,5,0.9176 ± 0.0020
+LightGBM (all),packer_upx,238,5,1.0000 ± 0.0000
+LightGBM (all),packer_vmprotect,311,5,0.9627 ± 0.0037
+LightGBM (all),packer_themida,416,5,0.9933 ± 0.0011
+LightGBM (all),packer_nsis,139,5,0.7583 ± 0.0173
+LightGBM (all),packer_enigmaprotector,24,5,0.9583 ± 0.0000
+Domain-adv. (packer GRL),tag_packed,1158,3,0.9013 ± 0.0086
+Domain-adv. (packer GRL),tag_not_packed,13854,3,0.8858 ± 0.0088
+Domain-adv. (packer GRL),sens_packed,4322,3,0.9271 ± 0.0087
+Domain-adv. (packer GRL),sens_not_packed,10690,3,0.8707 ± 0.0138
+Domain-adv. (packer GRL),packer_upx,238,3,0.9958 ± 0.0000
+Domain-adv. (packer GRL),packer_vmprotect,311,3,0.9571 ± 0.0049
+Domain-adv. (packer GRL),packer_themida,416,3,0.9872 ± 0.0037
+Domain-adv. (packer GRL),packer_nsis,139,3,0.3381 ± 0.0639
+Domain-adv. (packer GRL),packer_enigmaprotector,24,3,0.9167 ± 0.0000
+− L_obf,tag_packed,1158,5,0.9105 ± 0.0171
+− L_obf,tag_not_packed,13854,5,0.8918 ± 0.0079
+− L_obf,sens_packed,4322,5,0.9306 ± 0.0094
+− L_obf,sens_not_packed,10690,5,0.8782 ± 0.0092
+− L_obf,packer_upx,238,5,0.9992 ± 0.0019
+− L_obf,packer_vmprotect,311,5,0.9473 ± 0.0145
+− L_obf,packer_themida,416,5,0.9885 ± 0.0039
+− L_obf,packer_nsis,139,5,0.4331 ± 0.1170
+− L_obf,packer_enigmaprotector,24,5,0.9000 ± 0.0228
+FIMLoc (capa packer caps masked),tag_packed,,3,0.9102 ± 0.0206
+FIMLoc (capa packer caps masked),tag_not_packed,,3,0.8866 ± 0.0089
+FIMLoc (capa packer caps masked),sens_packed,,3,0.9294 ± 0.0133
+FIMLoc (capa packer caps masked),sens_not_packed,,3,0.8719 ± 0.0090
+Attention (no integrity) (capa packer caps masked),tag_packed,,3,0.9085 ± 0.0211
+Attention (no integrity) (capa packer caps masked),tag_not_packed,,3,0.8900 ± 0.0068
+Attention (no integrity) (capa packer caps masked),sens_packed,,3,0.9280 ± 0.0147
+Attention (no integrity) (capa packer caps masked),sens_not_packed,,3,0.8767 ± 0.0076
+LightGBM (all) (capa packer caps masked),tag_packed,,3,0.9583 ± 0.0005
+LightGBM (all) (capa packer caps masked),tag_not_packed,,3,0.9270 ± 0.0022
+LightGBM (all) (capa packer caps masked),sens_packed,,3,0.9593 ± 0.0006
+LightGBM (all) (capa packer caps masked),sens_not_packed,,3,0.9173 ± 0.0027

@@ -1,0 +1,11 @@
+Method,Data / protocol,Label,Seeds,ROC-AUC,TPR @ FPR 1%,TPR @ FPR 0.1%,Macro-F1,"ΔAUC, M4 tamper 0.5 (sim.)","P vs FIMLoc, AUC (Holm)"
+Quo Vadis meta-model [2] (static GBDT + emulation CNN; reproduced),"D2 Quo Vadis, release split (Jan→Apr 2022), 17,402 test files",measured,5,0.9988 ± 0.0004,0.9851 ± 0.0088,0.9369 ± 0.0089,0.9786 ± 0.0029,0.0003 ± 0.0002,7.35e-05 (0.000306)
+"Nebula [3] (authors' transformer, API-sequence input; reproduced)","D2 Quo Vadis, release split (Jan→Apr 2022), 17,402 test files",measured,5,0.9036 ± 0.0119,0.4012 ± 0.0645,0.2661 ± 0.0454,0.7700 ± 0.0159,0.1222 ± 0.0043,6.12e-05 (0.000306)
+LightGBM on EMBER v2 features (strongest S5 baseline),"D2 Quo Vadis, release split (Jan→Apr 2022), 17,402 test files",measured,5,0.9994 ± 0.0000,0.9937 ± 0.0004,0.9484 ± 0.0028,0.9733 ± 0.0004,0.0005 ± 0.0001,0.000164 (0.000493)
+FIMLoc (this work),"D2 Quo Vadis, release split (Jan→Apr 2022), 17,402 test files",measured,5,0.9972 ± 0.0004,0.9601 ± 0.0119,0.6911 ± 0.0920,0.9790 ± 0.0054,0.0001 ± 0.0000,—
+"FIMLoc + caug (this work, variant)","D2 Quo Vadis, release split (Jan→Apr 2022), 17,402 test files",measured,5,0.9960 ± 0.0004,0.9454 ± 0.0108,0.4238 ± 0.1805,0.9723 ± 0.0018,0.0000 ± 0.0001,0.00116 (0.00232)
+API-sequence view only: window-CNN M4 encoder (S5 single-modality baseline),"D2 Quo Vadis, release split (Jan→Apr 2022), 17,402 test files",measured,3,0.8816 ± 0.0109,0.2535 ± 0.1104,0.1297 ± 0.0848,0.7915 ± 0.0242,0.0566 ± 0.0054,0.00278 (0.00278)
+API-sequence view only: Quo Vadis emulation module [2] (reproduced),"D2, same split",measured,5,0.9199 ± 0.0060,—,—,—,—,—
+"Nebula [3], as reported (whitespace tokenizer)",Speakeasy reports of the Quo Vadis samples; authors' test set (Table 7),reported,—,0.9664,—,0.5703,F1 0.9058,—,—
+"Quo Vadis [2], as reported (4 modules incl. file path, MalConv)",Quo Vadis test set (Sec. 5.1),reported,—,—,—,0.8628 (detection rate),—,—,—
+"EMBER2024 LightGBM [1], as reported",EMBER2024 test set (Sec. 4.1); our D1 LightGBM: 0.9960,reported,—,0.9949,0.9448,—,—,—,—

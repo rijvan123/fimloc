@@ -1,0 +1,5 @@
+Method,Data / protocol,Label,Seeds,ROC-AUC,TPR @ FPR 1%,TPR @ FPR 0.1%,Macro-F1,"ΔAUC, M4 tamper 0.5 (sim.)","P vs FIMLoc, AUC (Holm)"
+"Mamba gated static fusion, Chen et al. [22], as reported",authors' 42k Hybrid-RAW set (abstract; Tables 7–8),reported,—,0.978,0.811,0.602,F1 0.961,—,—
+"Incomplete-evidence detector, Karbab [41] (preprint), as reported",author's Win32 sets (Table 7),reported,—,0.999,0.990,—,F1 0.990,—,—
+"MeMalDet, Maniriho et al. [6], as reported","MemMal-D2024, binary, train 2017–2019 / test 2020 (Tables 8, 10)",reported,—,—,—,—,accuracy 98.82% (TestsetA3); weighted F1 0.9872 (TestsetA1),—,—
+"EmberGBDT in EXE-Bench, Ponte et al. [14], as reported",EMBER 2017 training; temporal bins of the Quo Vadis Speakeasy set (Table I),reported,—,—,—,—,"temporal score T 0.78; performance score P 0.99 (composite, not AUC)",—,—

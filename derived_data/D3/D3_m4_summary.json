@@ -1,0 +1,10 @@
+{
+ "reports_read": 31844,
+ "unique": 31844,
+ "pe_targets": 29956,
+ "with_call_marks": 31045,
+ "with_gt_window_in_first_L_calls": 29768,
+ "families_nonempty": 31844,
+ "L": 4096,
+ "W": 16
+}

@@ -1,0 +1,67 @@
+{"method": "fimloc", "seed": 0, "cfg": {"save": "d2_fimloc_s0"}, "tag": "d2_fimloc_s0"}
+{"method": "attn", "seed": 0, "cfg": {}, "tag": "d2_attn_s0"}
+{"method": "moe", "seed": 0, "cfg": {}, "tag": "d2_moe_s0"}
+{"method": "evid", "seed": 0, "cfg": {}, "tag": "d2_evid_s0"}
+{"method": "early", "seed": 0, "cfg": {}, "tag": "d2_early_s0"}
+{"method": "single_m1", "seed": 0, "cfg": {}, "tag": "d2_single_m1_s0"}
+{"method": "single_m2", "seed": 0, "cfg": {}, "tag": "d2_single_m2_s0"}
+{"method": "single_m4", "seed": 0, "cfg": {}, "tag": "d2_single_m4_s0"}
+{"method": "advtrain", "seed": 0, "cfg": {}, "tag": "d2_advtrain_s0"}
+{"method": "lgbm", "seed": 0, "cfg": {}, "tag": "d2_lgbm_s0"}
+{"method": "late", "seed": 0, "cfg": {}, "tag": "d2_late_s0"}
+{"method": "stack", "seed": 0, "cfg": {}, "tag": "d2_stack_s0"}
+{"method": "abl_nogate", "seed": 0, "cfg": {"gate": false}, "tag": "d2_abl_nogate_s0"}
+{"method": "abl_nocon", "seed": 0, "cfg": {"lam": [0, 0, 0, 1.0]}, "tag": "d2_abl_nocon_s0"}
+{"method": "fimloc_caug", "seed": 0, "cfg": {}, "tag": "d2_fimloc_caug_s0"}
+{"method": "attn_caug", "seed": 0, "cfg": {}, "tag": "d2_attn_caug_s0"}
+{"method": "fimloc_caug", "seed": 1, "cfg": {}, "tag": "d2_fimloc_caug_s1"}
+{"method": "attn_caug", "seed": 1, "cfg": {}, "tag": "d2_attn_caug_s1"}
+{"method": "fimloc_caug", "seed": 2, "cfg": {}, "tag": "d2_fimloc_caug_s2"}
+{"method": "attn_caug", "seed": 2, "cfg": {}, "tag": "d2_attn_caug_s2"}
+{"method": "fimloc_caug", "seed": 3, "cfg": {}, "tag": "d2_fimloc_caug_s3"}
+{"method": "attn_caug", "seed": 3, "cfg": {}, "tag": "d2_attn_caug_s3"}
+{"method": "fimloc_caug", "seed": 4, "cfg": {}, "tag": "d2_fimloc_caug_s4"}
+{"method": "attn_caug", "seed": 4, "cfg": {}, "tag": "d2_attn_caug_s4"}
+{"method": "transfer", "seed": 0, "cfg": {}, "tag": "d2_transfer_s0"}
+{"method": "fimloc", "seed": 1, "cfg": {"save": "d2_fimloc_s1"}, "tag": "d2_fimloc_s1"}
+{"method": "attn", "seed": 1, "cfg": {}, "tag": "d2_attn_s1"}
+{"method": "moe", "seed": 1, "cfg": {}, "tag": "d2_moe_s1"}
+{"method": "evid", "seed": 1, "cfg": {}, "tag": "d2_evid_s1"}
+{"method": "early", "seed": 1, "cfg": {}, "tag": "d2_early_s1"}
+{"method": "single_m1", "seed": 1, "cfg": {}, "tag": "d2_single_m1_s1"}
+{"method": "single_m2", "seed": 1, "cfg": {}, "tag": "d2_single_m2_s1"}
+{"method": "single_m4", "seed": 1, "cfg": {}, "tag": "d2_single_m4_s1"}
+{"method": "advtrain", "seed": 1, "cfg": {}, "tag": "d2_advtrain_s1"}
+{"method": "lgbm", "seed": 1, "cfg": {}, "tag": "d2_lgbm_s1"}
+{"method": "late", "seed": 1, "cfg": {}, "tag": "d2_late_s1"}
+{"method": "stack", "seed": 1, "cfg": {}, "tag": "d2_stack_s1"}
+{"method": "abl_nogate", "seed": 1, "cfg": {"gate": false}, "tag": "d2_abl_nogate_s1"}
+{"method": "abl_nocon", "seed": 1, "cfg": {"lam": [0, 0, 0, 1.0]}, "tag": "d2_abl_nocon_s1"}
+{"method": "transfer", "seed": 1, "cfg": {}, "tag": "d2_transfer_s1"}
+{"method": "fimloc", "seed": 2, "cfg": {"save": "d2_fimloc_s2"}, "tag": "d2_fimloc_s2"}
+{"method": "attn", "seed": 2, "cfg": {}, "tag": "d2_attn_s2"}
+{"method": "moe", "seed": 2, "cfg": {}, "tag": "d2_moe_s2"}
+{"method": "evid", "seed": 2, "cfg": {}, "tag": "d2_evid_s2"}
+{"method": "early", "seed": 2, "cfg": {}, "tag": "d2_early_s2"}
+{"method": "single_m1", "seed": 2, "cfg": {}, "tag": "d2_single_m1_s2"}
+{"method": "single_m2", "seed": 2, "cfg": {}, "tag": "d2_single_m2_s2"}
+{"method": "single_m4", "seed": 2, "cfg": {}, "tag": "d2_single_m4_s2"}
+{"method": "advtrain", "seed": 2, "cfg": {}, "tag": "d2_advtrain_s2"}
+{"method": "lgbm", "seed": 2, "cfg": {}, "tag": "d2_lgbm_s2"}
+{"method": "late", "seed": 2, "cfg": {}, "tag": "d2_late_s2"}
+{"method": "stack", "seed": 2, "cfg": {}, "tag": "d2_stack_s2"}
+{"method": "abl_nogate", "seed": 2, "cfg": {"gate": false}, "tag": "d2_abl_nogate_s2"}
+{"method": "abl_nocon", "seed": 2, "cfg": {"lam": [0, 0, 0, 1.0]}, "tag": "d2_abl_nocon_s2"}
+{"method": "transfer", "seed": 2, "cfg": {}, "tag": "d2_transfer_s2"}
+{"method": "fimloc", "seed": 3, "cfg": {"save": "d2_fimloc_s3"}, "tag": "d2_fimloc_s3"}
+{"method": "attn", "seed": 3, "cfg": {}, "tag": "d2_attn_s3"}
+{"method": "lgbm", "seed": 3, "cfg": {}, "tag": "d2_lgbm_s3"}
+{"method": "abl_nogate", "seed": 3, "cfg": {"gate": false}, "tag": "d2_abl_nogate_s3"}
+{"method": "abl_nocon", "seed": 3, "cfg": {"lam": [0, 0, 0, 1.0]}, "tag": "d2_abl_nocon_s3"}
+{"method": "transfer", "seed": 3, "cfg": {}, "tag": "d2_transfer_s3"}
+{"method": "fimloc", "seed": 4, "cfg": {"save": "d2_fimloc_s4"}, "tag": "d2_fimloc_s4"}
+{"method": "attn", "seed": 4, "cfg": {}, "tag": "d2_attn_s4"}
+{"method": "lgbm", "seed": 4, "cfg": {}, "tag": "d2_lgbm_s4"}
+{"method": "abl_nogate", "seed": 4, "cfg": {"gate": false}, "tag": "d2_abl_nogate_s4"}
+{"method": "abl_nocon", "seed": 4, "cfg": {"lam": [0, 0, 0, 1.0]}, "tag": "d2_abl_nocon_s4"}
+{"method": "transfer", "seed": 4, "cfg": {}, "tag": "d2_transfer_s4"}
